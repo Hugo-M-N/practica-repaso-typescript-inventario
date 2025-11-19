@@ -1,4 +1,4 @@
-import { Producto } from "../domain/entities/Producto";
+import { Producto } from "../domain/entities/Producto.js";
 
 export const productos: Producto[] = [
 { id: 1, nombre: "Teclado", categoria: "Periféricos", stock: 10 },
