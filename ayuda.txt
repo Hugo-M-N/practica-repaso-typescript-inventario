@@ -1,0 +1,17 @@
+GIT
+---
+git init
+git add .
+git commit -m "Mensaje"
+git push | git push --set-upstream <nombreRama> -- Primer push a una rama sin commits
+
+Funciones asincronas
+--------------------
+funcion asincrona f1() -> f1().then((respuesta)=>{}).catch((error)=>{})  respuesta==resolve(respuesta) && error==reject(error)
+
+Estructura del proyecto
+-----------------------
+public -> dist/ && index.html
+src -> data/ && domain/entities/ && services/ && main.ts
+.gitignore
+tsconfig.ts -- Porfavor este archivo que este.
